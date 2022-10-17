@@ -1,5 +1,6 @@
 คำสั่ง Download NVM
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
+
+`curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash`
 
 วิธีสร้างไฟล์  .zshrc
 1. ไปที่ path ของเครื่อง ด้วยคำสั่ง
